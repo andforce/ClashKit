@@ -1,0 +1,8 @@
+# gomobile 编译产物（大二进制，可由源码重编，见 README）
+*.xcframework/
+
+# Go
+/vendor/
+*.o
+*.a
+.DS_Store
